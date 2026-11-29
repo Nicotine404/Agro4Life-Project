@@ -82,7 +82,7 @@ Sigue estos pasos para ejecutar el proyecto localmente en tu entorno de desarrol
 * Node.js v18.0.0 o superior
 * npm o yarn
 * Clave de API de Google Gemini (`GEMINI_API_KEY`)
-* Proyecto en Supabase (Opcional para persistencia completa)
+
 
 ### Pasos de Instalación
 
